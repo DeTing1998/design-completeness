@@ -1,4 +1,4 @@
-# Design Completeness
+# How To Design
 
 [中文版](README.md) · **English**
 
