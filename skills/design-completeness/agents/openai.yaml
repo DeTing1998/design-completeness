@@ -1,0 +1,3 @@
+interface:
+  display_name: "设计全集原则"
+  short_description: "用于设计拆分和评测框架，关注逻辑全集、逐层完备与自明性"
